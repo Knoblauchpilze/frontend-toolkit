@@ -43,7 +43,7 @@
 	"devDependencies": {
 		"@eslint/compat": "^2.1.1",
 		"@sveltejs/adapter-node": "^6.0.6",
-		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/kit": "^3.5.0",
 		"@sveltejs/package": "^3.0.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@types/node": "^26.6.11",
